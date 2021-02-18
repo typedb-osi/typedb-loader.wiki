@@ -14,6 +14,6 @@
 
 [Append Attributes](https://github.com/bayer-science-for-a-better-life/grami/wiki/Append-Attributes)
 
-[Update Schema](https://github.com/bayer-science-for-a-better-life/grami/wiki/Schema-Updating)
+[Schema Updating](https://github.com/bayer-science-for-a-better-life/grami/wiki/Schema-Updating)
 
 [Logging](https://github.com/bayer-science-for-a-better-life/grami/wiki/Configure-Logging)

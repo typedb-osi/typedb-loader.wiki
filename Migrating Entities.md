@@ -7,6 +7,8 @@ Please note that for each entity, at least one attribute should be required to a
 
 We will use the "person" entity from the phone-calls example to illustrate:
 
+## Schema
+
  ```GraphQL
 person sub entity,
     plays customer,
@@ -19,6 +21,8 @@ person sub entity,
     has age,
     has nick-name;
  ```
+
+## Processor Config
 
 Add the following processor object in your processor configuration file:
 
@@ -53,6 +57,8 @@ Add the following processor object in your processor configuration file:
 
 GraMi will ensure that all values in your data files adhere to the value type specified or try to cast them. GraMi will also ensure that no data records enter grakn that are incomplete (missing required attributes).
 
+## Data
+
 Next, you need to add a data configuration entry into your data configuration file. For example, for the [person](https://github.com/bayer-science-for-a-better-life/grami/tree/master/src/test/resources/phone-calls/person.csv) data file, which looks like this:
 
 ```CSV
@@ -62,6 +68,8 @@ Celinda,Bonick,+370 351 224 5176,London,52,
 Chryste,Lilywhite,+81 308 988 7153,London,66,
 ...
 ```
+
+## Data Config
 
 The corresponding data config entry would be:
 

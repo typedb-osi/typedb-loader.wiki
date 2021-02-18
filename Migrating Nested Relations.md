@@ -7,6 +7,8 @@ There are two ways to add relations into other relations:
 
 Be aware of unintended side-effects! Should your attribute be non-unique or your two players be part of more than one relation, you will add a relation-with-relation to each matching player relation!
 
+## Schema
+
 For example, given the following additions to our example schema:
 
 ```GraphQL
@@ -23,6 +25,8 @@ communication-channel sub relation,
     relates peer,
     relates past-call; # this is a call relation playing past-call
 ```
+
+## Processor Config
 
 We define the following processor object that will allow for adding a call as a past-call either by an identifying attribute or matching via its players (caller and callee):
 
@@ -74,7 +78,10 @@ We define the following processor object that will allow for adding a call as a 
     }
 ```
 
+
 1. This is how you can add a relation based on an identifying attribute:
+
+## Data - Attribute Matching
 
 Given the data file [communication-channel.csv](https://github.com/bayer-science-for-a-better-life/grami/tree/master/src/test/resources/phone-calls/communication-channel.csv):
 
@@ -85,6 +92,8 @@ peer_1,peer_2,call_started_at
 +370 351 224 5176,+62 533 266 3426,2018-09-15T12:12:59
 ...
 ```
+
+## Data Config - Attribute Matching
 
 The data config entry would be:
 
@@ -116,6 +125,8 @@ The data config entry would be:
 }
 ```
 
+## Data - Player Matching
+
 2. This is how you can add a relation based on player matching:
 
 Given the data file [communication-channel-pm.csv](https://github.com/bayer-science-for-a-better-life/grami/tree/master/src/test/resources/phone-calls/communication-channel-pm.csv):
@@ -126,6 +137,8 @@ peer_1,peer_2
 +7 171 898 0853,+57 629 420 5680
 ...
 ```
+
+## Data Config - Player Matching
 
 The data config entry would be identical to the one above, except for:
 

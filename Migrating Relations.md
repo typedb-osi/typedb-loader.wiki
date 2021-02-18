@@ -4,6 +4,8 @@ For each relation in your schema, define a processor object that specifies
 
 We will use the call relation from the phone-calls example to illustrate. Given the schema:
 
+## Schema
+
  ```GraphQL
 call sub relation,
     relates caller,
@@ -12,6 +14,8 @@ call sub relation,
     has duration,
     plays past-call;
  ```
+
+## Processor Config
 
 Add the following processor object:
 
@@ -57,6 +61,8 @@ Just as in the case for entities, GraMi will ensure that all values in your data
 
 We then create a mapping of the data file [call.csv](https://github.com/bayer-science-for-a-better-life/grami/tree/master/src/test/resources/phone-calls/call.csv) to the processor configuration:
 
+## Data
+
 Here is an excerpt of the data file:
 
 ```CSV
@@ -69,6 +75,8 @@ caller_id,callee_id,started_at,duration
 +81 308 988 7153,+351 515 605 7915,2018-09-23T22:23:25,336
 ...
 ```
+
+## Data Config
 
 The data config entry would be:
 
