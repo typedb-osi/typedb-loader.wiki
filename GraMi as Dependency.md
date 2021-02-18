@@ -1,6 +1,4 @@
-## Add GraMi as dependency
-
-### Maven:
+## Maven:
 
 Add jitpack and grakn as repositories:
 
@@ -26,7 +24,7 @@ Add GraMi as dependency:
 </dependency>
 ```
 
-### Gradle:
+## Gradle:
 
 Add jitpack and grakn as repositories:
 ```
