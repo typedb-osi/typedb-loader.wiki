@@ -1,19 +1,19 @@
 # GraMi Wiki TOC
 
-[Migrating Entities]()
+[Migrating Entities](https://github.com/bayer-science-for-a-better-life/grami/wiki/Migrating-Entities)
 
-[Migrating Relations]()
+[Migrating Relations](https://github.com/bayer-science-for-a-better-life/grami/wiki/Migrating-Relations)
 
-[Migrating Nested Relations]()
+[Migrating Nested Relations](https://github.com/bayer-science-for-a-better-life/grami/wiki/Migrating-Nested-Relations)
 
-[Preprocessing]()
+[Preprocessing](https://github.com/bayer-science-for-a-better-life/grami/wiki/Preprocessing)
 
-[GraMi as a Dependency]()
+[GraMi as a Dependency](https://github.com/bayer-science-for-a-better-life/grami/wiki/GraMi-as-Dependency)
 
-[GraMi Executable CLI]()
+[GraMi Executable CLI](https://github.com/bayer-science-for-a-better-life/grami/wiki/Grami-as-Executable-CLI)
 
-[Attribute Appending to Existing Things]()
+[Append Attributes](https://github.com/bayer-science-for-a-better-life/grami/wiki/Append-Attributes)
 
-[Update Schema]()
+[Update Schema](https://github.com/bayer-science-for-a-better-life/grami/wiki/Schema-Updating)
 
-[Logging]()
+[Logging](https://github.com/bayer-science-for-a-better-life/grami/wiki/Configure-Logging)
