@@ -1,5 +1,3 @@
-# Migrating Relations
-
 For each relation in your schema, define a processor object that specifies
 - each relation attribute, its value type, and whether it is required
 - each relation player of type entity, its role, identifying attribute in the data file and value type, as well as whether the player is required

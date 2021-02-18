@@ -1,5 +1,3 @@
-# Configure Logging
-
 For control of GraMi logging, add the following to your log4j2.xml configuration:
 
 ```XML

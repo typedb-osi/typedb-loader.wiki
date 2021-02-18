@@ -1,5 +1,3 @@
-# Attribute Appending
-
 It is often convenient to be able to append attributes to existing entities/relations that have already been inserted.
 
 Given [append-twitter.csv](https://github.com/bayer-science-for-a-better-life/grami/tree/master/src/test/resources/phone-calls/append-twitter.csv):

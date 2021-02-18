@@ -1,5 +1,3 @@
-# Migrating Entities
-
 For each entity in your schema, define a processor object that specifies for each entity attribute
 - its concept name
 - its value type

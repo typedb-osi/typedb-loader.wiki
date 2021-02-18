@@ -1,5 +1,3 @@
-# Preprocessors
-
 Sometimes your data comes in an almost useful format. GraMi allows you to pre-process attribute columns using a regex preprocessor (any other ideas welcome!). It works like so:
 
 After slightly extending our example schema by another attribute:

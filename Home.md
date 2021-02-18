@@ -1,4 +1,4 @@
-# GraMi Wiki TOC
+Welcome to the GraMi Wiki!
 
 [Migrating Entities](https://github.com/bayer-science-for-a-better-life/grami/wiki/Migrating-Entities)
 

@@ -1,5 +1,3 @@
-# Using GraMi in your Java Application:
-
 ## Add GraMi as dependency
 
 ### Maven:

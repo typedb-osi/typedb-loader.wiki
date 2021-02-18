@@ -1,5 +1,3 @@
-# Using GraMi as a Command-Line Application:
-
 Download the .zip/.tar file [here](https://github.com/bayer-science-for-a-better-life/grami/releases). After unpacking, you can run it directly out of the /bin directory:
 
 ```Shell

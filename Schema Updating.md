@@ -1,5 +1,3 @@
-# Schema Updating
-
 When using it in your own application:
 ```Java
 package migration;
