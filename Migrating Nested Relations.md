@@ -31,7 +31,9 @@ communication-channel sub relation,
 We define the following processor object that will allow for adding a call as a past-call either by an identifying attribute or matching via its players (caller and callee):
 
 ```
-{
+[
+    {...},                                      // some other processor
+    {
       "processor": "communication-channel",
       "processorType": "Relation-with-Relation",
       "schemaType": "communication-channel",
@@ -76,6 +78,7 @@ We define the following processor object that will allow for adding a call as a 
         }
       }
     }
+]
 ```
 
 

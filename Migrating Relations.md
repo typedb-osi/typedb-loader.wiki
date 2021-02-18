@@ -20,41 +20,44 @@ call sub relation,
 Add the following processor object:
 
 ```
-{
-    "processor": "call",                                // the ID of your processor
-    "processorType": "relation",                        // creates a relation
-    "schemaType": "call",                               // of type call
-    "conceptGenerators": {
-        "players": {                                        // with the following players according to schema
-            "caller": {                                         // ID of player generator
-                "playerType": "person",                             // matches entity of type person
-                "uniquePlayerId": "phone-number",                   // using attribute phone-number as unique identifier for type person
-                "idValueType": "string",                            // of value type string
-                "roleType": "caller",                               // inserts person as player the role caller
-                "required": true                                    // which is a required role for each data record                
+[
+    {...},                                      // some other processor
+    {
+        "processor": "call",                                // the ID of your processor
+        "processorType": "relation",                        // creates a relation
+        "schemaType": "call",                               // of type call
+        "conceptGenerators": {
+            "players": {                                        // with the following players according to schema
+                "caller": {                                         // ID of player generator
+                    "playerType": "person",                             // matches entity of type person
+                    "uniquePlayerId": "phone-number",                   // using attribute phone-number as unique identifier for type person
+                    "idValueType": "string",                            // of value type string
+                    "roleType": "caller",                               // inserts person as player the role caller
+                    "required": true                                    // which is a required role for each data record                
+                },
+                "callee": {                                         // ID of player generator
+                    "playerType": "person",                             // matches entity of type person
+                    "uniquePlayerId": "phone-number",                   // using attribute phone-number as unique identifier for type person
+                    "idValueType": "string",                            // of value type string
+                    "roleType": "calle",                                // inserts person as player the role callee
+                    "required": true                                    // which is a required role for each data record                
+                }
             },
-            "callee": {                                         // ID of player generator
-                "playerType": "person",                             // matches entity of type person
-                "uniquePlayerId": "phone-number",                   // using attribute phone-number as unique identifier for type person
-                "idValueType": "string",                            // of value type string
-                "roleType": "calle",                                // inserts person as player the role callee
-                "required": true                                    // which is a required role for each data record                
-            }
-        },
-        "attributes": {                                     // with the following attributes according to schema
-            "started-at": {                                     // ID of attribute generator
-                "attributeType": "started-at",                      // creates "started-at" attributes
-                "valueType": "datetime",                            // of value type datetime
-                "required": true                                    // which is required for each data record
-            },
-            "duration": {                                       // ID of attribute generator
-                "attributeType": "duration",                        // creates "duration" attributes
-                "valueType": "long",                                // of value type long
-                "required": true                                    // which is required for each data record
+            "attributes": {                                     // with the following attributes according to schema
+                "started-at": {                                     // ID of attribute generator
+                    "attributeType": "started-at",                      // creates "started-at" attributes
+                    "valueType": "datetime",                            // of value type datetime
+                    "required": true                                    // which is required for each data record
+                },
+                "duration": {                                       // ID of attribute generator
+                    "attributeType": "duration",                        // creates "duration" attributes
+                    "valueType": "long",                                // of value type long
+                    "required": true                                    // which is required for each data record
+                }
             }
         }
     }
-}
+]
 ```
 
 Just as in the case for entities, GraMi will ensure that all values in your data files adhere to the value type specified or try to cast them. GraMi will also ensure that no data records enter grakn that are incomplete (missing required attributes/players).

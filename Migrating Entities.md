@@ -27,32 +27,35 @@ person sub entity,
 Add the following processor object in your processor configuration file:
 
 ```
-{
-    "processor": "person",                  // the ID of your processor
-    "processorType": "entity",              // creates an entity
-    "schemaType": "person",                 // of type person
-    "conceptGenerators": {
-        "attributes": {                             // with the following attributes according to schema
-            "first-name": {                             // ID of attribute generator
-                "attributeType": "first-name",              // creates "first-name" attributes
-                "valueType": "string",                      // of value type string (other possibilities: long, double, boolean, or datetime)
-                "required": false                           // which is not required for each data record
-            },
-            < lines omitted >
-            "phone-number": {                           // ID of attribute generator
-                "attributeType": "phone-number",            // creates "phone-number" attributes
-                "valueType": "string",                      // of value type string
-                "required": true                            // which is required for each data record
-            },
-            < lines omitted >
-            "nick-name": {                              // ID of attribute generator
-                "attributeType": "nick-name",               // creates "phone-number" attributes
-                "valueType": "string",                      // of value type string
-                "required": false                           // which is required for each data record
+[
+    {...},                                      // some other processor
+    {
+        "processor": "person",                  // the ID of your processor
+        "processorType": "entity",              // creates an entity
+        "schemaType": "person",                 // of type person
+        "conceptGenerators": {
+            "attributes": {                             // with the following attributes according to schema
+                "first-name": {                             // ID of attribute generator
+                    "attributeType": "first-name",              // creates "first-name" attributes
+                    "valueType": "string",                      // of value type string (other possibilities: long, double, boolean, or datetime)
+                    "required": false                           // which is not required for each data record
+                },
+                < lines omitted >
+                "phone-number": {                           // ID of attribute generator
+                    "attributeType": "phone-number",            // creates "phone-number" attributes
+                    "valueType": "string",                      // of value type string
+                    "required": true                            // which is required for each data record
+                },
+                < lines omitted >
+                "nick-name": {                              // ID of attribute generator
+                    "attributeType": "nick-name",               // creates "phone-number" attributes
+                    "valueType": "string",                      // of value type string
+                    "required": false                           // which is required for each data record
+                }
             }
         }
     }
-}
+]
 ```
 
 GraMi will ensure that all values in your data files adhere to the value type specified or try to cast them. GraMi will also ensure that no data records enter grakn that are incomplete (missing required attributes).
