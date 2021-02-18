@@ -1,19 +1,19 @@
 # GraMi Wiki TOC
 
-###[Migrating Entities]()
+[Migrating Entities]()
 
-###[Migrating Relations]()
+[Migrating Relations]()
 
-###[Migrating Nested Relations]()
+[Migrating Nested Relations]()
 
-###[Preprocessing]()
+[Preprocessing]()
 
-###[GraMi as a Dependency]()
+[GraMi as a Dependency]()
 
-###[GraMi Executable CLI]()
+[GraMi Executable CLI]()
 
-###[Attribute Appending to Existing Things]()
+[Attribute Appending to Existing Things]()
 
-###[Update Schema]()
+[Update Schema]()
 
-###[Logging]()
+[Logging]()
