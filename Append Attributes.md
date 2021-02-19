@@ -21,7 +21,7 @@ twitter-username sub attribute,
 
 person sub entity,
         ...
-        has twitter-username;
+        owns twitter-username;
 ```
 
 ### Processor Configuration

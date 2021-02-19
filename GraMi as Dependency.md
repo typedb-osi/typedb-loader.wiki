@@ -20,7 +20,7 @@ Add GraMi as dependency:
 <dependency>
     <groupId>io.github.bayer-science-for-a-better-life</groupId>
     <artifactId>grami</artifactId>
-    <version>0.1.0</version>
+    <version>0.1.0-alpha-9</version>
 </dependency>
 ```
 
@@ -39,7 +39,7 @@ Add GraMi as dependency:
 ```
 dependencies {
     ...
-    implementation 'com.github.bayer-science-for-a-better-life:grami:0.1.0'
+    implementation 'com.github.bayer-science-for-a-better-life:grami:0.1.0-alpha-9'
 }
 ```
 
