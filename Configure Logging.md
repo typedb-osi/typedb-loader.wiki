@@ -32,4 +32,4 @@ For control of GraMi logging, add the following to your log4j2.xml configuration
 </Configuration>
 ```
 
-For tracking the progress of your importing, the suggested logging level for GraMi is "INFO". For more detailed output, set the level to DEBUG or TRACE at your convenience:
+For tracking the progress of your importing, the suggested logging level for GraMi is "INFO". For more detailed output, set the level to DEBUG or TRACE at your convenience.

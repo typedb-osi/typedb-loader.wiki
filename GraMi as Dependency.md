@@ -20,7 +20,7 @@ Add GraMi as dependency:
 <dependency>
     <groupId>io.github.bayer-science-for-a-better-life</groupId>
     <artifactId>grami</artifactId>
-    <version>0.0.1</version>
+    <version>0.1.0</version>
 </dependency>
 ```
 
@@ -39,7 +39,7 @@ Add GraMi as dependency:
 ```
 dependencies {
     ...
-    implementation 'com.github.bayer-science-for-a-better-life:grami:0.0.1'
+    implementation 'com.github.bayer-science-for-a-better-life:grami:0.1.0'
 }
 ```
 
@@ -61,10 +61,10 @@ public class Migration {
     private static final String dataConfig = "/path/to/your/dataConfig.json";
     private static final String migrationStatus = "/path/to/your/migrationStatus.json";
 
-    private static final String graknURI = "127.0.0.1:48555";               // defines which grakn server to migrate into
-    private static final String keyspaceName = "yourFavoriteKeyspace";      // defines which keyspace to migrate into
+    private static final String graknURI = "127.0.0.1:1729";               // defines which grakn server to migrate into
+    private static final String databaseName = "yourFavoriteDatabase";      // defines which keyspace to migrate into
 
-    private static final MigrationConfig migrationConfig = new MigrationConfig(graknURI, keyspaceName, schema, dataConfig, processorConfig);
+    private static final MigrationConfig migrationConfig = new MigrationConfig(graknURI, databaseName, schema, dataConfig, processorConfig);
 
     public static void main(String[] args) throws IOException {
         GraknMigrator mig = new GraknMigrator(migrationConfig, migrationStatus, true);
@@ -74,9 +74,11 @@ public class Migration {
 ```
 
 The boolean flag cleanAndMigrate set to *true* as shown in:
+
 ```Java
 GraknMigrator mig = new GraknMigrator(migrationConfig, migrationStatus, true);
 ```
+
 will, if exists, delete the schema and all data in the given keyspace.
 If set to *false*, GraMi will continue migration according to the migrationStatus file - meaning it will continue where it left off previously and leave the schema as it is.
 
@@ -85,6 +87,7 @@ As for
 ```Java
 mig.migrate(true, true, true, true);
 ```
+
 - setting all to false will only reapply the schema if cleanAndMigration is set to true - otherwise it will do nothing
 - setting the first flag to true will migrate entities
 - setting the second flag to true will migrate the relations in addition

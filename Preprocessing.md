@@ -7,7 +7,7 @@ fakebook-link sub attribute,
 
 person sub entity,
         ...
-        has fakebook-link;
+        owns fakebook-link;
 ```
 
 ### Data Config

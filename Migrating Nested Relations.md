@@ -1,11 +1,11 @@
-Grakn comes with the powerful feature of using relations as players in other relations. Just remember that a relation-with-relation/s must be added AFTER the relations that will act as players in the relation have been migrated. GraMi will migrate all relation-with-relations after having migrated entities and relations - but keep this in mind as you are building your graph - relations are only inserted as expected when all its players are already present.
+Grakn comes with the powerful feature of using relations as players in other relations. Just remember that a nested relation must be added AFTER the relations that will act as players in the relation have been migrated. GraMi will migrate all nested relations after having migrated entities and relations - but keep this in mind as you are building your graph - relations are only inserted as expected when all its players are already present.
 
 There are two ways to add relations into other relations:
 
 1. Either by an identifying attribute (similar to adding an entity as described above)
 2. By providing players that are used to match the relation that will be added to the relation
 
-Be aware of unintended side-effects! Should your attribute be non-unique or your two players be part of more than one relation, you will add a relation-with-relation to each matching player relation!
+Be aware of unintended side-effects! Should your attribute be non-unique or your two players be part of more than one relation, you will add a nested relation for each matching player relation!
 
 ## Schema
 
@@ -14,11 +14,11 @@ For example, given the following additions to our example schema:
 ```GraphQL
 person sub entity,
     ...,
-    plays peer;
+    plays communication-channel:peer;
 
 call sub relation,
     ...,
-    plays past-call;
+    plays communication-channel:past-call;
 
 # This is the new relation-with-relation:
 communication-channel sub relation,

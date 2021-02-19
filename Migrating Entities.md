@@ -11,15 +11,13 @@ We will use the "person" entity from the phone-calls example to illustrate:
 
  ```GraphQL
 person sub entity,
-    plays customer,
-    plays caller,
-    plays callee,
-    has first-name,
-    has last-name,
-    has phone-number,
-    has city,
-    has age,
-    has nick-name;
+    ...,
+    owns first-name,
+    owns last-name,
+    owns phone-number,
+    owns city,
+    owns age,
+    owns nick-name;
  ```
 
 ## Processor Config

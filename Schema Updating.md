@@ -10,9 +10,9 @@ public class Migration {
 
     private static final String schema = "/path/to/your/updated-schema.gql";
     private static final String graknURI = "127.0.0.1:1729";               // defines which grakn server to migrate into
-    private static final String keyspaceName = "yourFavoriteKeyspace";      // defines which keyspace to migrate into
+    private static final String databaseName = "yourFavoriteDatabase";      // defines which keyspace to migrate into
 
-    private static final SchemaUpdateConfig suConfig = new SchemaUpdateConfig(graknURI, keyspaceName, schema);
+    private static final SchemaUpdateConfig suConfig = new SchemaUpdateConfig(graknURI, databaseName, schema);
 
     public static void main(String[] args) throws IOException {        
         SchemaUpdater su = new SchemaUpdater(suConfig);

@@ -10,9 +10,10 @@ We will use the call relation from the phone-calls example to illustrate. Given 
 call sub relation,
     relates caller,
     relates callee,
-    has started-at,
-    has duration,
-    plays past-call;
+    owns started-at,
+    owns duration,
+    owns call-rating,
+    ...;
  ```
 
 ## Processor Config
