@@ -9,7 +9,7 @@ The following is the default order of migrating data using grami:
 
 This sequence covers most use cases. For exceptions, you can do the following in your data config:
 
-```JSON
+```
 "person-order3": {
     "orderAfter": 3,
     "dataPath": "src/test/resources/phone-calls/person3.csv",
