@@ -19,7 +19,6 @@ grami will create two log files (one for the application progress/warnings/error
 Usage: grami migrate [-hV] [-cm] -db=<databaseName> -dc=<dataConfigFilePath>
                      [-g=<graknURI>] -ms=<migrationStatusFilePath>
                      -pc=<processorConfigFilePath> -s=<schemaFilePath>
-                     [-sc=<scope>]
 run a migration
       -cm, --cleanMigration  optional - delete old schema and data and restart
                                migration from scratch - default: continue
@@ -37,20 +36,11 @@ run a migration
                              processor config file in JSON format
   -s, --schemaFile=<schemaFilePath>
                              your schema file as .gql
-      -sc, --scope=<scope>   optional - set migration scope: 0 - apply schema
-                               only (Note: this has no effect unless you also
-                               set the cleanMigration flag to true.); 1 -
-                               migrate entities; 2 - migrate entities &
-                               relations; 3 - migrate entites, relations, &
-                               relation-with-relations; everything else
-                               defaults to 4 - migrate all (entities,
-                               relations, relation-with-relations,
-                               append-attributes
   -V, --version              Print version information and exit.
 ```
 
 ### grami schema update help:
-``
+
 ```Shell
 Usage: grami schema-update [-hV] -db=<databaseName> [-g=<graknURI>]
                            -s=<schemaFilePath>
