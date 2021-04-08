@@ -20,7 +20,7 @@ Add GraMi as dependency:
 <dependency>
     <groupId>io.github.bayer-science-for-a-better-life</groupId>
     <artifactId>grami</artifactId>
-    <version>0.1.0-alpha-9</version>
+    <version>0.1.1</version>
 </dependency>
 ```
 
@@ -39,7 +39,7 @@ Add GraMi as dependency:
 ```
 dependencies {
     ...
-    implementation 'com.github.bayer-science-for-a-better-life:grami:0.1.0-alpha-9'
+    implementation 'com.github.bayer-science-for-a-better-life:grami:0.1.1'
 }
 ```
 
@@ -81,17 +81,3 @@ GraknMigrator mig = new GraknMigrator(migrationConfig, migrationStatus, true);
 
 will, if exists, delete the schema and all data in the given keyspace.
 If set to *false*, GraMi will continue migration according to the migrationStatus file - meaning it will continue where it left off previously and leave the schema as it is.
-
-
-As for
-```Java
-mig.migrate(true, true, true, true);
-```
-
-- setting all to false will only reapply the schema if cleanAndMigration is set to true - otherwise it will do nothing
-- setting the first flag to true will migrate entities
-- setting the second flag to true will migrate the relations in addition
-- setting the third flag to true will migrate the relation-with-relations in addition
-- setting the fourth flag to true will migrate the append-attributes in addition
-
-These flags exist because it is sometimes convenient for debugging during early development of the database model to migrate the three different classes one after the other.
