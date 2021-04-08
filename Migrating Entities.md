@@ -79,7 +79,7 @@ The corresponding data config entry would be:
     "dataPath": "path/to/person.csv",                   // the absolute path to your data file
     "separator": ",",                                   // the separation character used in your data file (alternatives: "\t", ";", etc...)
     "processor": "person",                              // processor from processor config file
-    "batchSize": 2000,                                  // batchSize to be used for this data file
+    "batchSize": 50,                                  // batchSize to be used for this data file
     "threads": 4,                                       // # of threads to be used for this data file
     "attributes": [                                     // attribute columns present in the data file
         {

@@ -89,7 +89,7 @@ The data config entry would be:
     "dataPath": "path/to/call.csv",             // the absolute path to your data file
     "separator": ",",                                   // the separation character used in your data file (alternatives: "\t", ";", etc...)
     "processor": "call",                                // processor from processor config file
-    "batchSize": 100,                                   // batchSize to be used for this data file
+    "batchSize": 50,                                   // batchSize to be used for this data file
     "threads": 4,                                       // # of threads to be used for this data file
     "players": [                                        // player columns present in the data file
         {
