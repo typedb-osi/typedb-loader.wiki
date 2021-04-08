@@ -68,7 +68,7 @@ public class Migration {
 
     public static void main(String[] args) throws IOException {
         GraknMigrator mig = new GraknMigrator(migrationConfig, migrationStatus, true);
-        mig.migrate(true, true, true, true);
+        mig.migrate();
     }
 }
 ```
