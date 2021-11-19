@@ -1,8 +1,10 @@
-## Welcome to the GraMi Wiki!
+# Welcome to the TypeDB Loader Wiki
 
-[Migrating Attributes](https://github.com/bayer-science-for-a-better-life/grami/wiki/Migrating-Attributes)
+[Global Configuration](https://github.com/bayer-science-for-a-better-life/grami/wiki/Global-Configuration)
 
-[Migrating Entities](https://github.com/bayer-science-for-a-better-life/grami/wiki/Migrating-Entities)
+[Loading Attributes](https://github.com/bayer-science-for-a-better-life/grami/wiki/Loading-Attributes)
+
+[Loading Entities](https://github.com/bayer-science-for-a-better-life/grami/wiki/Loading-Entities)
 
 [Migrating Relations](https://github.com/bayer-science-for-a-better-life/grami/wiki/Migrating-Relations)
 
@@ -20,6 +22,37 @@
 
 [GraMi Executable CLI](https://github.com/bayer-science-for-a-better-life/grami/wiki/Grami-as-Executable-CLI)
 
-[Schema Updating](https://github.com/bayer-science-for-a-better-life/grami/wiki/Schema-Updating)
-
 [Logging](https://github.com/bayer-science-for-a-better-life/grami/wiki/Configure-Logging)
+
+
+---
+---
+---
+---
+---
+
+#### You can find documentation for older version of TypeDB Loader (GraMi) here:
+
+[Migrating Attributes](https://github.com/bayer-science-for-a-better-life/grami/wiki/grami/Migrating-Attributes)
+
+[Migrating Entities](https://github.com/bayer-science-for-a-better-life/grami/wiki/grami/Migrating-Entities)
+
+[Migrating Relations](https://github.com/bayer-science-for-a-better-life/grami/wiki/grami/Migrating-Relations)
+
+[Migrating Nested Relations](https://github.com/bayer-science-for-a-better-life/grami/wiki/grami/Migrating-Nested-Relations)
+
+[Migrating Attribute Player Relations](https://github.com/bayer-science-for-a-better-life/grami/wiki/grami/Migrating-Attribute-Player-Relations)
+
+[Append Attributes](https://github.com/bayer-science-for-a-better-life/grami/wiki/grami/Append-Attributes)
+
+[Default and Custom Migration Order](https://github.com/bayer-science-for-a-better-life/grami/wiki/grami/Custom-Migration-Order)
+
+[Preprocessing](https://github.com/bayer-science-for-a-better-life/grami/wiki/grami/Preprocessing)
+
+[GraMi as a Dependency](https://github.com/bayer-science-for-a-better-life/grami/wiki/grami/GraMi-as-Dependency)
+
+[GraMi Executable CLI](https://github.com/bayer-science-for-a-better-life/grami/wiki/grami/Grami-as-Executable-CLI)
+
+[Schema Updating](https://github.com/bayer-science-for-a-better-life/grami/wiki/grami/Schema-Updating)
+
+[Logging](https://github.com/bayer-science-for-a-better-life/grami/wiki/grami/Configure-Logging)
