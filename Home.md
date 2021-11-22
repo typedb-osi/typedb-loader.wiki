@@ -6,23 +6,23 @@
 
 [Loading Entities](https://github.com/bayer-science-for-a-better-life/grami/wiki/Loading-Entities)
 
-[Migrating Relations](https://github.com/bayer-science-for-a-better-life/grami/wiki/Migrating-Relations)
+[Loading Relations](https://github.com/bayer-science-for-a-better-life/grami/wiki/Loading-Relations)
 
-[Migrating Nested Relations](https://github.com/bayer-science-for-a-better-life/grami/wiki/Migrating-Nested-Relations)
+[Appending Attributes](https://github.com/bayer-science-for-a-better-life/grami/wiki/Appending-Attributes)
 
-[Migrating Attribute Player Relations](https://github.com/bayer-science-for-a-better-life/grami/wiki/Migrating-Attribute-Player-Relations)
+[Append Or Insert](https://github.com/bayer-science-for-a-better-life/grami/wiki/Append-Or-Insert)
 
-[Append Attributes](https://github.com/bayer-science-for-a-better-life/grami/wiki/Append-Attributes)
-
-[Default and Custom Migration Order](https://github.com/bayer-science-for-a-better-life/grami/wiki/Custom-Migration-Order)
+[Custom Load Order](https://github.com/bayer-science-for-a-better-life/grami/wiki/Custom-Load-Order)
 
 [Preprocessing](https://github.com/bayer-science-for-a-better-life/grami/wiki/Preprocessing)
 
-[GraMi as a Dependency](https://github.com/bayer-science-for-a-better-life/grami/wiki/GraMi-as-Dependency)
+[TypeDB Loader as a Dependency](https://github.com/bayer-science-for-a-better-life/grami/wiki/TypeDB-Loader-as-Dependency)
 
-[GraMi Executable CLI](https://github.com/bayer-science-for-a-better-life/grami/wiki/Grami-as-Executable-CLI)
+[TypeDB Loader Executable CLI](https://github.com/bayer-science-for-a-better-life/grami/wiki/TypeDB-Loader-as-Executable-CLI)
 
-[Logging](https://github.com/bayer-science-for-a-better-life/grami/wiki/Configure-Logging)
+[Error Logging](https://github.com/bayer-science-for-a-better-life/grami/wiki/Error-Logging)
+
+[Application Logging](https://github.com/bayer-science-for-a-better-life/grami/wiki/Configure-Application-Logging)
 
 
 ---
