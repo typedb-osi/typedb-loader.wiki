@@ -28,4 +28,4 @@
 ---
 
 
-#### You can find documentation for older version of TypeDB Loader (GraMi) here: [Legacy Docs](https://github.com/bayer-science-for-a-better-life/grami/wiki/grami/Legacy.md)
+#### You can find documentation for older version of TypeDB Loader (GraMi) here: [Legacy Docs](https://github.com/bayer-science-for-a-better-life/grami/wiki/grami/Legacy)
