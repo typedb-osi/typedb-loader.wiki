@@ -9,6 +9,10 @@ Add jitpack and grakn as repositories:
         <url>https://repo.vaticle.com/repository/maven/</url>
     </repository>
     <repository>
+        <id>typedb</id>
+        <url>https://repo.vaticle.com/repository/osi-maven/</url>
+    </repository>
+    <repository>
         <id>jitpack.io</id>
         <url>https://jitpack.io</url>
     </repository>
@@ -18,9 +22,9 @@ Add jitpack and grakn as repositories:
 Add TypeDB Loader as dependency:
 ```XML
 <dependency>
-    <groupId>io.github.bayer-science-for-a-better-life</groupId>
-    <artifactId>TypeDBLoader</artifactId>
-    <version>1.0.0</version>
+    <groupId>com.vaticle.typedb-osi</groupId>
+    <artifactId>typedb-loader</artifactId>
+    <version>1.2.0</version>
 </dependency>
 ```
 
@@ -31,6 +35,7 @@ Add jitpack and grakn as repositories:
 repositories {
     ...
     maven { url 'https://repo.vaticle.com/repository/maven/'}
+    maven { url 'https://repo.vaticle.com/repository/osi-maven/'}
     maven { url 'https://jitpack.io' }
 }
 ```
@@ -39,7 +44,7 @@ Add GraMi as dependency:
 ```
 dependencies {
     ...
-    implementation 'com.github.bayer-science-for-a-better-life:typedbloader:1.0.0'
+    implementation 'com.vaticle.typedb-osi:typedb-loader:1.2.0'
 }
 ```
 
