@@ -11,10 +11,10 @@ Download a released [.zip/.tar file](https://github.com/bayer-science-for-a-bett
 ### TypeDB Loader help:
 
 ```Shell
-./bin/typedbloader load -h
-Usage: typedbloader load [-hV] [-cm] [-ls] -c=<dataConfigFilePath>
+./bin/typedb-loader load --help
+Usage: typedb-loader load [-hV] [-cm] [-ls] [-mi] -c=<dataConfigFilePath>
                           -db=<databaseName> [-tdb=<typedbURI>]
-load data
+load data and/or schema
   -c, --config=<dataConfigFilePath>
                           config file in JSON format
       -cm, --cleanMigration
@@ -22,10 +22,12 @@ load data
                             migration from scratch - default: continue previous
                             migration, if exists
       -db, --database=<databaseName>
-                          target database in your grakn instance
+                          target database in your TypeDB instance
   -h, --help              Show this help message and exit.
       -ls, --loadSchema   optional - reload schema when continuing a migration
                             (ignored when clean migration)
+      -mi, --allowMultiInsert
+                          Don't reject match-inserts to match multiple answers.
       -tdb, --typedb=<typedbURI>
                           optional - TypeDB server in format: server:port
                             (default: localhost:1729)
