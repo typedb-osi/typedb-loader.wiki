@@ -6,11 +6,11 @@ Add jitpack and grakn as repositories:
 <repositories>
     <repository>
         <id>typedb</id>
-        <url>https://repo.vaticle.com/repository/maven/</url>
+        <url>https://repo.typedb.com/public/public-release/maven</url>
     </repository>
     <repository>
-        <id>typedb</id>
-        <url>https://repo.vaticle.com/repository/osi-maven/</url>
+        <id>typedb-osi</id>
+        <url>https://repo.typedb.com/public/osi/maven/</url>
     </repository>
     <repository>
         <id>jitpack.io</id>
@@ -24,18 +24,18 @@ Add TypeDB Loader as dependency:
 <dependency>
     <groupId>com.vaticle.typedb-osi</groupId>
     <artifactId>typedb-loader</artifactId>
-    <version>1.2.0</version>
+    <version>__VERSION__</version>
 </dependency>
 ```
 
 ## Gradle:
 
-Add jitpack and grakn as repositories:
+Add jitpack and typedb as repositories:
 ```
 repositories {
     ...
-    maven { url 'https://repo.vaticle.com/repository/maven/'}
-    maven { url 'https://repo.vaticle.com/repository/osi-maven/'}
+    maven { url 'https://repo.typedb.com/public/public-release/maven/'}
+    maven { url 'https://repo.typedb.com/public/osi/maven/'}
     maven { url 'https://jitpack.io' }
 }
 ```
